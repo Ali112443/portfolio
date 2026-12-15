@@ -10,8 +10,8 @@
   --accent: #C8925C;
   --accent-2: #E6B988;
   --accent-soft: rgba(200,146,92,.12);
-  --pop: #3ED2AE;
-  --pop-2: #7BE8CC;
+  --pop: #f3f3f3;
+  --pop-2: #FFF8EC;
   --pill-bg: #1B140F;
   --pill-text: #E4D7CA;
   --radius: 14px;
@@ -178,9 +178,9 @@ strong { color: var(--text); font-weight: 500; }
 .btn-primary {
   background: linear-gradient(135deg, var(--pop) 0%, var(--pop-2) 100%);
   color: #0C0907;
-  box-shadow: 0 8px 24px -10px rgba(62,210,174,.65);
+  box-shadow: 0 8px 24px -10px rgba(243,230,211,.35);
 }
-.btn-primary:hover { box-shadow: 0 12px 32px -8px rgba(62,210,174,.85); }
+.btn-primary:hover { box-shadow: 0 12px 32px -8px rgba(243,230,211,.5); }
 .btn-ghost:hover { border-color: var(--accent); }
 .btn-ghost { background: transparent; color: var(--text); border-color: var(--divider); }
 .btn-ghost:hover { background: var(--surface); }

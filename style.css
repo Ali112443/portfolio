@@ -182,10 +182,6 @@ strong { color: var(--text); font-weight: 500; }
 }
 .btn-primary:hover { box-shadow: 0 12px 32px -8px rgba(62,210,174,.85); }
 .btn-ghost:hover { border-color: var(--accent); }
-.btn.btn-cv { border-color: rgba(230,185,136,.35); color: var(--accent-2); }
-.btn.btn-cv:hover { border-color: var(--accent-2); background: rgba(230,185,136,.08); }
-.btn-cv svg { transition: transform .25s var(--ease); }
-.btn-cv:hover svg { transform: translateY(2px); }
 .btn-ghost { background: transparent; color: var(--text); border-color: var(--divider); }
 .btn-ghost:hover { background: var(--surface); }
 

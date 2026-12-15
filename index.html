@@ -3,40 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ali — Frontend Developer</title>
-  <meta name="description" content="Personal portfolio of Ali, a junior Angular frontend developer.">
+  <title>Ali Emara — Frontend Developer (Angular)</title>
+  <meta name="description" content="Ali Emara — frontend developer building fast, responsive, production-ready web apps with Angular and TypeScript.">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta property="og:title" content="Ali Emara — Frontend Developer">
+  <meta property="og:description" content="Angular & TypeScript developer. Three live e-commerce projects shipped.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="spotlight" aria-hidden="true"></div>
+  <a class="skip-link" href="#about">Skip to content</a>
+
   <div class="layout">
     <header class="sidebar">
       <div class="sidebar-top">
         <div class="intro">
-          <h1 class="site-name">Ali</h1>
-          <p class="site-role">Frontend Developer</p>
-          <p class="site-tagline">I build clean, simple websites with Angular.</p>
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to opportunities</p>
+          <h1 class="site-name">Ali Emara</h1>
+          <p class="site-role">Frontend Developer <span class="role-sep">/</span> Angular</p>
+          <p class="site-tagline">
+            I build fast, responsive and accessible web apps with
+            <strong>Angular</strong> and <strong>TypeScript</strong> — from clean component
+            architecture to a shipped, live product.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projects">View my work</a>
+            <a class="btn btn-ghost" href="mailto:emaraaali5@gmail.com">Get in touch</a>
+          </div>
         </div>
 
         <nav class="site-nav" aria-label="Primary">
           <ul class="nav-list">
-            <li>
-              <a href="#about" class="nav-link is-active">
-                <span class="nav-line" aria-hidden="true"></span>
-                <span class="nav-label">About</span>
-              </a>
-            </li>
-            <li>
-              <a href="#projects" class="nav-link">
-                <span class="nav-line" aria-hidden="true"></span>
-                <span class="nav-label">Projects</span>
-              </a>
-            </li>
-            <li>
-              <a href="#contact" class="nav-link">
-                <span class="nav-line" aria-hidden="true"></span>
-                <span class="nav-label">Contact</span>
-              </a>
-            </li>
+            <li><a href="#about" class="nav-link is-active"><span class="nav-num">01</span><span class="nav-line" aria-hidden="true"></span><span class="nav-label">About</span></a></li>
+            <li><a href="#skills" class="nav-link"><span class="nav-num">02</span><span class="nav-line" aria-hidden="true"></span><span class="nav-label">Skills</span></a></li>
+            <li><a href="#projects" class="nav-link"><span class="nav-num">03</span><span class="nav-line" aria-hidden="true"></span><span class="nav-label">Projects</span></a></li>
+            <li><a href="#contact" class="nav-link"><span class="nav-num">04</span><span class="nav-line" aria-hidden="true"></span><span class="nav-label">Contact</span></a></li>
           </ul>
         </nav>
       </div>
@@ -44,95 +48,237 @@
       <ul class="social-list" aria-label="Social links">
         <li>
           <a href="https://github.com/Ali112443" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22"></path>
-            </svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22"></path></svg>
           </a>
         </li>
         <li>
           <a href="https://www.linkedin.com/in/ali-emara-93b848347" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
-            </svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
           </a>
         </li>
         <li>
-          <a href="mailto:emaraaali5@gmail.com" target="_blank" rel="noopener" aria-label="Email">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-              <path d="M22 6l-10 7L2 6"></path>
-            </svg>
+          <a href="mailto:emaraaali5@gmail.com" aria-label="Email">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M22 6l-10 7L2 6"></path></svg>
           </a>
         </li>
       </ul>
     </header>
 
     <main class="content">
-      <section id="about" class="section">
-        <h2 class="section-label">About</h2>
-        <p>
-          I'm a web development student learning and building frontend applications with Angular and TypeScript.
-          Most of my time goes into practicing component structure, responsive layouts, and keeping HTML and CSS simple.
-          I enjoy working on clear, functional interfaces that are easy to use and maintain.
+      <!-- ABOUT -->
+      <section id="about" class="section reveal">
+        <h2 class="section-label"><span>01</span> About</h2>
+        <p class="lead">
+          I'm a frontend developer focused on <strong>Angular</strong>. I care about the details that make
+          a product feel solid: a clear component structure, typed and predictable state, layouts that
+          hold up on every screen, and interfaces people understand without thinking.
         </p>
+        <p>
+          I've designed, built and deployed three e-commerce storefronts end to end — each with its own
+          admin CMS for managing products, orders, stock and coupons — from the customer-facing UI
+          to a real backend and a production deployment. I'm now
+          looking for a team where I can contribute from day one and keep growing as an engineer.
+        </p>
+
+        <dl class="stats">
+          <div class="stat"><dt>Live projects</dt><dd>3</dd></div>
+          <div class="stat"><dt>Main stack</dt><dd>Angular</dd></div>
+          <div class="stat"><dt>Admin CMS</dt><dd>In every project</dd></div>
+        </dl>
       </section>
 
+      <!-- SKILLS -->
+      <section id="skills" class="section reveal">
+        <h2 class="section-label"><span>02</span> Skills</h2>
+        <div class="skill-grid">
+          <div class="skill-card">
+            <h3>Core</h3>
+            <ul class="pill-list">
+              <li class="pill">Angular</li>
+              <li class="pill">TypeScript</li>
+              <li class="pill">JavaScript</li>
+              <li class="pill">HTML5</li>
+              <li class="pill">CSS3</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Angular</h3>
+            <ul class="pill-list">
+              <li class="pill">Standalone components</li>
+              <li class="pill">Signals</li>
+              <li class="pill">Routing</li>
+              <li class="pill">Services &amp; DI</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Tools &amp; Platform</h3>
+            <ul class="pill-list">
+              <li class="pill">Git &amp; GitHub</li>
+              <li class="pill">Supabase</li>
+              <li class="pill">Vercel</li>
+              <li class="pill">Cloudflare Workers</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Practices</h3>
+            <ul class="pill-list">
+              <li class="pill">Responsive design</li>
+              <li class="pill">Accessibility</li>
+              <li class="pill">Clean, maintainable CSS</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
       <section id="projects" class="section">
-        <h2 class="section-label">Projects</h2>
+        <h2 class="section-label"><span>03</span> Selected Projects</h2>
+
         <ul class="project-list">
-          <li>
-            <a class="project-row" href="https://gym-ecommerce-zcsq.vercel.app/" target="_blank" rel="noopener">
-              <span class="project-kicker">E-COMMERCE</span>
-              <span class="project-body">
-                <span class="project-title">Gym E-commerce <span class="project-arrow" aria-hidden="true">&#8599;</span></span>
-                <span class="project-desc">An online storefront built for browsing and shopping gym equipment and fitness gear.</span>
-                <span class="project-tags">
-                  <span class="pill">E-commerce</span>
-                </span>
-              </span>
+          <li class="reveal">
+            <a class="project-card is-featured" href="https://aroma-store-sage.vercel.app" target="_blank" rel="noopener">
+              <div class="project-cover cover-aroma" aria-hidden="true">
+                <div class="browser-bar"><i></i><i></i><i></i><span>aroma-store-sage.vercel.app</span></div>
+                <div class="cover-art">
+                  <span class="cover-mark">Aroma</span>
+                  <span class="cover-sub">Maison de Parfum</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="project-kicker">Featured · E-commerce</p>
+                <h3 class="project-title">Aroma — Perfume Store <span class="project-arrow" aria-hidden="true">&#8599;</span></h3>
+                <p class="project-desc">
+                  A boutique perfume house storefront with a curated collection of ten fragrances.
+                  Built with modern Angular and Signals for reactive state, styled entirely with
+                  hand-written CSS for an elegant, premium feel.
+                </p>
+                <div class="cms">
+                  <p class="cms-head"><span class="cms-badge">CMS</span> Includes a full admin dashboard</p>
+                  <ul class="cms-list">
+                    <li><strong>Secure admin sign-in</strong> — a protected area only the store owner can access</li>
+                    <li><strong>Dashboard</strong> — an overview of the whole perfume collection at a glance</li>
+                    <li><strong>Product management</strong> — add new perfumes, edit details and prices, and update the catalogue live</li>
+                  </ul>
+                </div>
+                <ul class="pill-list">
+                  <li class="pill">Angular</li>
+                  <li class="pill">Signals</li>
+                  <li class="pill">TypeScript</li>
+                  <li class="pill">Plain CSS</li>
+                  <li class="pill">CMS</li>
+                </ul>
+              </div>
             </a>
           </li>
-          <li>
-            <a class="project-row" href="https://salem-store-prod.emaraaali5.workers.dev/" target="_blank" rel="noopener">
-              <span class="project-kicker">E-COMMERCE</span>
-              <span class="project-body">
-                <span class="project-title">Salem Store <span class="project-arrow" aria-hidden="true">&#8599;</span></span>
-                <span class="project-desc">A web storefront project focused on product listings and a straightforward shopping flow.</span>
-                <span class="project-tags">
-                  <span class="pill">E-commerce</span>
-                </span>
-              </span>
+
+          <li class="reveal">
+            <a class="project-card" href="https://gym-ecommerce-zcsq.vercel.app/" target="_blank" rel="noopener">
+              <div class="project-cover cover-gym" aria-hidden="true">
+                <div class="browser-bar"><i></i><i></i><i></i><span>gym-ecommerce.vercel.app</span></div>
+                <div class="cover-art">
+                  <span class="cover-mark">GYM</span>
+                  <span class="cover-sub">Equipment &amp; Gear</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="project-kicker">E-commerce</p>
+                <h3 class="project-title">Gym E-commerce <span class="project-arrow" aria-hidden="true">&#8599;</span></h3>
+                <p class="project-desc">
+                  An online storefront for gym equipment and fitness gear, with product browsing,
+                  user accounts, wishlist, cart, checkout and order history — powered by a Supabase backend
+                  and deployed to production on Vercel.
+                </p>
+                <div class="cms">
+                  <p class="cms-head"><span class="cms-badge">CMS</span> Includes a full admin dashboard</p>
+                  <ul class="cms-list">
+                    <li><strong>Statistics</strong> — a sales and orders dashboard to track how the store is performing</li>
+                    <li><strong>Products &amp; variants</strong> — create and edit products, categories, sizes and per-variant stock</li>
+                    <li><strong>Stock alerts</strong> — set low-stock thresholds and get alerted before items run out</li>
+                    <li><strong>Orders</strong> — view and manage customer orders and their status</li>
+                    <li><strong>Coupons &amp; shipping</strong> — create discount codes and set shipping areas and their fees</li>
+                    <li><strong>Store settings</strong> — control store-wide settings without touching code</li>
+                  </ul>
+                </div>
+                <ul class="pill-list">
+                  <li class="pill">Angular</li>
+                  <li class="pill">Supabase</li>
+                  <li class="pill">Auth</li>
+                  <li class="pill">CMS</li>
+                  <li class="pill">Vercel</li>
+                </ul>
+              </div>
             </a>
           </li>
-          <li>
-            <a class="project-row" href="https://scoop-store-sigma.vercel.app/shop" target="_blank" rel="noopener">
-              <span class="project-kicker">E-COMMERCE</span>
-              <span class="project-body">
-                <span class="project-title">Scoop Supplements <span class="project-arrow" aria-hidden="true">&#8599;</span></span>
-                <span class="project-desc">An e-commerce shop interface for viewing and ordering supplement products.</span>
-                <span class="project-tags">
-                  <span class="pill">E-commerce</span>
-                </span>
-              </span>
+
+          <li class="reveal">
+            <a class="project-card" href="https://salem-store-prod.emaraaali5.workers.dev/" target="_blank" rel="noopener">
+              <div class="project-cover cover-salem" aria-hidden="true">
+                <div class="browser-bar"><i></i><i></i><i></i><span>salem-store.workers.dev</span></div>
+                <div class="cover-art">
+                  <span class="cover-mark">DR. Salem</span>
+                  <span class="cover-sub">Supplements &amp; Nutrition</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="project-kicker">E-commerce</p>
+                <h3 class="project-title">DR. Salem Store <span class="project-arrow" aria-hidden="true">&#8599;</span></h3>
+                <p class="project-desc">
+                  A sports-nutrition store for whey protein, creatine, mass gainers and pre-workout
+                  products, with user accounts, wishlist, checkout, order tracking, FAQs and policy pages —
+                  powered by Supabase and served from Cloudflare's edge.
+                </p>
+                <div class="cms">
+                  <p class="cms-head"><span class="cms-badge">CMS</span> Includes a full admin dashboard</p>
+                  <ul class="cms-list">
+                    <li><strong>Statistics</strong> — a dashboard for sales, orders and store performance</li>
+                    <li><strong>Orders &amp; returns</strong> — manage orders plus a full returns &amp; exchanges workflow</li>
+                    <li><strong>Products &amp; stock</strong> — manage the catalogue with low-stock alerts and thresholds</li>
+                    <li><strong>Coupons &amp; shipping</strong> — discount codes and per-area shipping configuration</li>
+                    <li><strong>Store settings</strong> — manage store info and content from the admin panel</li>
+                  </ul>
+                </div>
+                <ul class="pill-list">
+                  <li class="pill">Angular</li>
+                  <li class="pill">Supabase</li>
+                  <li class="pill">Auth</li>
+                  <li class="pill">CMS</li>
+                  <li class="pill">Cloudflare Workers</li>
+                </ul>
+              </div>
             </a>
           </li>
         </ul>
+
+        <a class="more-link" href="https://github.com/Ali112443" target="_blank" rel="noopener">
+          See more on GitHub <span aria-hidden="true">&rarr;</span>
+        </a>
       </section>
 
-      <section id="contact" class="section">
-        <h2 class="section-label">Contact</h2>
-        <p>You can reach me by email or find me on the links below.</p>
-        <ul class="contact-list">
-          <li><a href="mailto:emaraaali5@gmail.com">emaraaali5@gmail.com</a></li>
-          <li><a href="https://github.com/Ali112443" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/ali-emara-93b848347" target="_blank" rel="noopener">LinkedIn</a></li>
-        </ul>
+      <!-- CONTACT -->
+      <section id="contact" class="section reveal">
+        <h2 class="section-label"><span>04</span> Contact</h2>
+        <div class="contact-card">
+          <h3 class="contact-title">Let's build something together.</h3>
+          <p>
+            I'm currently open to frontend / Angular roles and internships.
+            If you think I'd be a good fit for your team, my inbox is always open.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:emaraaali5@gmail.com">Say hello</a>
+            <button class="btn btn-ghost copy-btn" type="button" data-copy="emaraaali5@gmail.com">
+              <span class="copy-text">emaraaali5@gmail.com</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+          </div>
+          <ul class="contact-list">
+            <li><a href="https://github.com/Ali112443" target="_blank" rel="noopener">GitHub &#8599;</a></li>
+            <li><a href="https://www.linkedin.com/in/ali-emara-93b848347" target="_blank" rel="noopener">LinkedIn &#8599;</a></li>
+          </ul>
+        </div>
       </section>
 
       <footer class="site-footer">
-        <p>&copy; 2026 Ali</p>
+        <p>Designed &amp; built by Ali Emara · &copy; <span id="year">2026</span></p>
       </footer>
     </main>
   </div>
